@@ -6,63 +6,42 @@
 
 | Total Problems | Topics |
 |---|---|
-| 1 | 7 |
+| 1 | 4 |
 
 ---
 
 ## 📂 Topic-Wise Problems
 
-- [bitmasks](#bitmasks) (1)
 - [brute force](#brute-force) (1)
-- [dfs and similar](#dfs-and-similar) (1)
-- [dp](#dp) (1)
-- [graphs](#graphs) (1)
-- [greedy](#greedy) (1)
-- [shortest paths](#shortest-paths) (1)
+- [data structures](#data-structures) (1)
+- [number theory](#number-theory) (1)
+- [two pointers](#two-pointers) (1)
 
 ---
-
-### bitmasks
-
-| # | Problem | Difficulty | Solution |
-|---|---------|------------|----------|
-| 1661B | [Getting Zero](https://codeforces.com/contest/1661/problem/B) | 1300 | [Java 21](https://github.com/ChakravarthiRepalle01/CodeForces/blob/HEAD/1661/B%20-%20Getting%20Zero/solution.java) |
 
 ### brute force
 
 | # | Problem | Difficulty | Solution |
 |---|---------|------------|----------|
-| 1661B | [Getting Zero](https://codeforces.com/contest/1661/problem/B) | 1300 | [Java 21](https://github.com/ChakravarthiRepalle01/CodeForces/blob/HEAD/1661/B%20-%20Getting%20Zero/solution.java) |
+| 1364A | [XXXXX](https://codeforces.com/contest/1364/problem/A) | 1200 | [Java 21](https://github.com/ChakravarthiRepalle01/CodeForces/blob/HEAD/1364/A%20-%20XXXXX/solution.java) |
 
-### dfs and similar
-
-| # | Problem | Difficulty | Solution |
-|---|---------|------------|----------|
-| 1661B | [Getting Zero](https://codeforces.com/contest/1661/problem/B) | 1300 | [Java 21](https://github.com/ChakravarthiRepalle01/CodeForces/blob/HEAD/1661/B%20-%20Getting%20Zero/solution.java) |
-
-### dp
+### data structures
 
 | # | Problem | Difficulty | Solution |
 |---|---------|------------|----------|
-| 1661B | [Getting Zero](https://codeforces.com/contest/1661/problem/B) | 1300 | [Java 21](https://github.com/ChakravarthiRepalle01/CodeForces/blob/HEAD/1661/B%20-%20Getting%20Zero/solution.java) |
+| 1364A | [XXXXX](https://codeforces.com/contest/1364/problem/A) | 1200 | [Java 21](https://github.com/ChakravarthiRepalle01/CodeForces/blob/HEAD/1364/A%20-%20XXXXX/solution.java) |
 
-### graphs
-
-| # | Problem | Difficulty | Solution |
-|---|---------|------------|----------|
-| 1661B | [Getting Zero](https://codeforces.com/contest/1661/problem/B) | 1300 | [Java 21](https://github.com/ChakravarthiRepalle01/CodeForces/blob/HEAD/1661/B%20-%20Getting%20Zero/solution.java) |
-
-### greedy
+### number theory
 
 | # | Problem | Difficulty | Solution |
 |---|---------|------------|----------|
-| 1661B | [Getting Zero](https://codeforces.com/contest/1661/problem/B) | 1300 | [Java 21](https://github.com/ChakravarthiRepalle01/CodeForces/blob/HEAD/1661/B%20-%20Getting%20Zero/solution.java) |
+| 1364A | [XXXXX](https://codeforces.com/contest/1364/problem/A) | 1200 | [Java 21](https://github.com/ChakravarthiRepalle01/CodeForces/blob/HEAD/1364/A%20-%20XXXXX/solution.java) |
 
-### shortest paths
+### two pointers
 
 | # | Problem | Difficulty | Solution |
 |---|---------|------------|----------|
-| 1661B | [Getting Zero](https://codeforces.com/contest/1661/problem/B) | 1300 | [Java 21](https://github.com/ChakravarthiRepalle01/CodeForces/blob/HEAD/1661/B%20-%20Getting%20Zero/solution.java) |
+| 1364A | [XXXXX](https://codeforces.com/contest/1364/problem/A) | 1200 | [Java 21](https://github.com/ChakravarthiRepalle01/CodeForces/blob/HEAD/1364/A%20-%20XXXXX/solution.java) |
 
 ---
 
